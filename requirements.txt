@@ -1,0 +1,6 @@
+streamlit
+numpy
+pandas
+pillow
+tqdm
+streamlit-drawable-canvas-fix
